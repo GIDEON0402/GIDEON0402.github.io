@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>About Gideon</title>
+<style>
+  /* Reset */
+  * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+
+  /* Body with stretched background image */
+  body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: white;
+    background: url('Gideon004.jpg') no-repeat center center fixed;
+    background-size: cover;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 2rem;
+    text-align: center;
+  }
+
+  /* Text outline for better visibility */
+  h1, p, ul {
+    text-shadow:
+      -2px -2px 0 #000,
+      2px -2px 0 #000,
+      -2px 2px 0 #000,
+      2px 2px 0 #000;
+  }
+
+  /* Heading */
+  h1 {
+    font-size: 3rem;
+    margin-bottom: 1.5rem;
+  }
+
+  /* Hobbies list styling */
+  ul {
+    list-style: none;
+    font-size: 1.5rem;
+    font-weight: 600;
+  }
+
+  ul li {
+    margin: 1rem 0;
+  }
+
+  /* Navigation link back to home */
+  nav {
+    margin-top: 3rem;
+  }
+
+  nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 1.25rem;
+    padding: 0.25rem 0.5rem;
+    border: 2px solid white;
+    border-radius: 6px;
+    transition: background-color 0.3s ease, color 0.3s ease;
+    text-shadow:
+      -2px -2px 0 #000,
+      2px -2px 0 #000,
+      -2px 2px 0 #000,
+      2px 2px 0 #000;
+  }
+
+  nav a:hover,
+  nav a:focus {
+    background-color: white;
+    color: #000;
+  }
+
+  /* Responsive scaling */
+  @media (max-width: 600px) {
+    h1 {
+      font-size: 2.2rem;
+    }
+    ul {
+      font-size: 1.2rem;
+    }
+    nav a {
+      font-size: 1.1rem;
+    }
+  }
+</style>
+</head>
+<body>
+  <h1>About Me</h1>
+  <p>Here are some of my favorite hobbies:</p>
+  <ul>
+    <li>Playing Basketball 🏀</li>
+    <li>Riding Motorcycle 🏍️</li>
+  </ul>
+  <nav>
+    <a href="index.html">← Back to Home</a>
+  </nav>
+</body>
+</html>

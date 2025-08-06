@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Contact Gideon</title>
+<style>
+  /* Reset */
+  * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+
+  /* Body with stretched background */
+  body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: white;
+    background: url('Gideon002.jpg') no-repeat center center fixed;
+    background-size: cover;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 2rem;
+    text-align: center;
+  }
+
+  /* Text outline */
+  h1, p, a {
+    text-shadow:
+      -2px -2px 0 #000,
+      2px -2px 0 #000,
+      -2px 2px 0 #000,
+      2px 2px 0 #000;
+  }
+
+  /* Heading */
+  h1 {
+    font-size: 3rem;
+    margin-bottom: 1.5rem;
+  }
+
+  /* Contact info */
+  .contact-info {
+    font-size: 1.3rem;
+    font-weight: 600;
+    margin-bottom: 2rem;
+    max-width: 400px;
+  }
+
+  .contact-info p {
+    margin: 0.8rem 0;
+  }
+
+  /* Social links */
+  a {
+    color: #a0e7ff;
+    text-decoration: none;
+    font-weight: 700;
+  }
+
+  a:hover,
+  a:focus {
+    text-decoration: underline;
+    color: #63cdda;
+  }
+
+  /* Navigation */
+  nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 1.25rem;
+    padding: 0.25rem 0.5rem;
+    border: 2px solid white;
+    border-radius: 6px;
+    transition: background-color 0.3s ease, color 0.3s ease;
+    text-shadow:
+      -2px -2px 0 #000,
+      2px -2px 0 #000,
+      -2px 2px 0 #000,
+      2px 2px 0 #000;
+  }
+
+  nav a:hover,
+  nav a:focus {
+    background-color: white;
+    color: #000;
+  }
+
+  /* Responsive */
+  @media (max-width: 600px) {
+    h1 {
+      font-size: 2.2rem;
+    }
+    .contact-info {
+      font-size: 1.1rem;
+    }
+    nav a {
+      font-size: 1.1rem;
+    }
+  }
+</style>
+</head>
+<body>
+  <h1>Contact Me</h1>
+  <div class="contact-info">
+    <p><strong>Name:</strong> Gideon C. Candilado</p>
+    <p><strong>Contact No.:</strong> 09354859376</p>
+    <p><strong>Facebook:</strong> <a href="https://www.facebook.com/Gideonthegreat" target="_blank" rel="noopener">Gideonthegreat</a></p>
+    <p><strong>Gmail:</strong> <a href="mailto:Gideonulol@gmail.com">Gideonulol@gmail.com</a></p>
+  </div>
+  <nav>
+    <a href="index.html">← Back to Home</a>
+  </nav>
+</body>
+</html>
